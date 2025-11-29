@@ -1,5 +1,5 @@
 # Contributors
-- [omkar ghule]  my first contribution
+- [Omkar Ghule](https://github.com/ghuleomkar) my first contribution
 - [Harish B](https://github.com/winharishbalu) happy to start my journey
 - [Prsai0110](https://github.com/prsai0110)
 - [Abhiranjan Kumar](https://github.com/ABHIRANJAN-kUMAR1)
